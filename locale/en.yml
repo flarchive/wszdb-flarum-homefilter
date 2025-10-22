@@ -1,0 +1,10 @@
+wszdb-homefilter:
+  admin:
+    keywords_label: Filter Keywords
+    keywords_help: Separate multiple keywords with commas, e.g., ad,spam,promotion
+    limit_label: Keyword Posts Display Limit
+    limit_help: Set the maximum number of posts containing keywords to display on the homepage (0 to hide completely)
+    filter_mode_label: Filter Mode
+    filter_mode_help: Choose whether to filter by title or tags
+    filter_mode_title: Title Filter
+    filter_mode_tags: Tags Filter
