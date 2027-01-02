@@ -1,0 +1,2 @@
+(()=>{var e={};e.n=r=>{var a=r&&r.__esModule?()=>r.default:()=>r;return e.d(a,{a}),a},e.d=(r,t)=>{for(var o in t)e.o(t,o)&&!e.o(r,o)&&Object.defineProperty(r,o,{enumerable:!0,get:t[o]})},e.o=(e,r)=>Object.prototype.hasOwnProperty.call(e,r),(()=>{"use strict";let r=flarum.reg.get("core","forum/app");e.n(r)().initializers.add("wszdb/flarum-homefilter",()=>{})})(),module.exports={}})();
+//# sourceMappingURL=forum.js.map
