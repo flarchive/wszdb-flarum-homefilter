@@ -2,21 +2,13 @@
 
 > **Read-only archive of released versions of wszdb/flarum-homefilter.** Not for installation: use [Packagist](https://packagist.org/packages/wszdb/flarum-homefilter) or the [upstream repository](https://github.com/wszdb/flarum-homefilter).
 
-**9** versions archived · Latest: [`1.1.0`](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v1.1.0) · License: `MIT` · Flarum: `^2.0.0`
+**0** versions archived · Latest: [`1.1.1`](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v1.1.1) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `0.5` | 2025-10-24 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.5) |
-| `0.6` | 2025-10-24 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.6) |
-| `v0.1` | 2025-10-21 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.1) |
-| `v0.2` | 2025-10-21 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.2) |
-| `v0.3` | 2025-10-22 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.3) |
-| `v0.4` | 2025-10-22 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.4) |
-| `v0.7` | 2025-11-08 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.7) |
-| `v0.8` | 2025-11-08 | `^1.8.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v0.8) |
-| `1.1.0` | 2027-01-01 | `^2.0.0` | [Browse](https://github.com/flarchive/wszdb-flarum-homefilter/tree/archive/v1.1.0) |
+| — | — | — | — |
 
 Catalog entry: [packages/wszdb-flarum-homefilter.json](https://github.com/flarchive/archive-index/blob/main/packages/wszdb-flarum-homefilter.json)
 
